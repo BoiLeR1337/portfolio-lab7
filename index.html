@@ -1,41 +1,88 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Личная страница лучшего друга Мэдкида.">
-  <title>Лучший друг Мэдкида</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио | Кремнев Николай</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header class="header wrap">
-    <a class="brand" href="#top">Моё портфолио</a>
-    <nav aria-label="Разделы страницы">
-      <a href="#about">Обо мне</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
-  </header>
-  <main class="wrap" id="top">
-    <section class="hero" aria-labelledby="intro">
-      <div>
-        <h1 id="intro">Лучший друг Мэдкида</h1>
-        <p>Здесь немного обо мне и о том, как со мной связаться.</p>
-        <a class="button" href="#contacts">Познакомиться</a>
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="index.html">Кремнев Николай</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="active" aria-current="page">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="skills.html">Навыки</a>
+        <a href="projects.html">Примеры работ</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="about">
+        <div class="about-text">
+          <h1>Портфолио</h1>
+          <h2>Кремнев Николай</h2>
+          <p class="subtitle">Веб-разработчик и дизайнер интерфейсов</p>
+          <p class="description">
+            Студент РГУ им. А. Н. Косыгина направления «Информационные технологии и дизайн»
+            (группа ИТКГ-525). Создаю современные веб-страницы, интерфейсы и учебные проекты.
+          </p>
+          <div class="facts">
+            <div class="fact-item">✦ РГУ им. А. Н. Косыгина</div>
+            <div class="fact-item">✦ HTML / CSS / UI-дизайн</div>
+          </div>
+          <div class="actions">
+            <a class="btn" href="about.html">Подробнее обо мне</a>
+            <a class="btn btn-outline" href="contacts.html">Связаться</a>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="photo.jpg" alt="Фотография Николая Кремнева">
+        </div>
+      </section>
+
+      <section class="sections-overview">
+        <h2>Разделы сайта</h2>
+        <p class="subtitle">Каждый раздел портфолио вынесен на отдельную страницу.</p>
+        <div class="sections-grid">
+          <a class="section-card" href="about.html">
+            <h3>Обо мне</h3>
+            <p>Информация об обучении в РГУ им. А. Н. Косыгина, профиле подготовки и профессиональных интересах.</p>
+            <span class="card-link">Открыть раздел →</span>
+          </a>
+          <a class="section-card" href="skills.html">
+            <h3>Навыки</h3>
+            <p>Ключевые Soft skills и Hard skills: вёрстка, UI/UX, работа с графикой, Git и современными инструментами.</p>
+            <span class="card-link">Открыть раздел →</span>
+          </a>
+          <a class="section-card" href="projects.html">
+            <h3>Примеры работ</h3>
+            <p>Подборка учебных и пет-проектов по веб-вёрстке и проектированию пользовательских интерфейсов.</p>
+            <span class="card-link">Открыть раздел →</span>
+          </a>
+          <a class="section-card" href="contacts.html">
+            <h3>Контакты</h3>
+            <p>Способы связи, прямые ссылки и QR-коды для быстрого перехода в Telegram, GitHub и звонка.</p>
+            <span class="card-link">Открыть раздел →</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Кремнев Н. Д., группа ИТКГ-525</span>
+      <div class="footer-links">
+        <a href="about.html">Обо мне</a>
+        <a href="skills.html">Навыки</a>
+        <a href="projects.html">Примеры работ</a>
+        <a href="contacts.html">Контакты</a>
       </div>
-      <img src="photo.jpg" alt="Моя фотография" fetchpriority="high">
-    </section>
-    <section class="section" id="about">
-      <h2>Обо мне</h2>
-      <p>Я лучший друг Мэдкида.</p>
-    </section>
-    <section class="section" id="contacts">
-      <h2>Контакты</h2>
-      <ul class="details">
-        <li><strong>Телефон</strong><a href="tel:+79932669962">+7 993 266-99-62</a></li>
-        <li><strong>ТГ</strong><a href="https://t.me/businessman1337">@businessman1337</a></li>
-      </ul>
-    </section>
-  </main>
-  <footer class="footer wrap"><a href="#top">Наверх ↑</a></footer>
+    </footer>
+  </div>
 </body>
 </html>

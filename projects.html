@@ -1,67 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Примеры работ | Кремнев Николай</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Работы — Николай Кремнев</title>
+  <meta name="description" content="Два интерактивных проекта для браузера. Медиатека и космическая анкета.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="container">
-    <header class="site-header">
-      <a class="brand" href="index.html">Кремнев Николай</a>
-      <nav class="nav" aria-label="Основная навигация">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="wrap top">
+    <a class="brand" href="index.html" aria-label="Николай Кремнев, на главную">
+      <img src="icon.svg" width="40" height="40" alt="">Николай Кремнев
+    </a>
+    <nav aria-label="Основная навигация">
         <a href="index.html">Главная</a>
         <a href="about.html">Обо мне</a>
         <a href="skills.html">Навыки</a>
-        <a href="projects.html" class="active" aria-current="page">Примеры работ</a>
+        <a href="projects.html" aria-current="page">Работы</a>
         <a href="contacts.html">Контакты</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="portfolio">
-        <h1>Примеры работ</h1>
-        <p class="subtitle">Учебные проекты по веб-вёрстке и интерфейсному дизайну</p>
-
-        <div class="works-grid">
-          <div class="work-item">
-            <h3>Вёрстка информационной страницы</h3>
-            <p>Многосекционный учебный проект с таблицей данных, адаптивной сеткой карточек и галереей.</p>
-            <img src="images/work1.png" alt="Скриншот проекта по вёрстке сайта">
-            <div class="work-tags">
-              <span class="work-tag">HTML5</span>
-              <span class="work-tag">CSS Grid</span>
-              <span class="work-tag">Адаптивность</span>
-            </div>
-          </div>
-
-          <div class="work-item">
-            <h3>UI-дизайн формы регистрации</h3>
-            <p>Разработка интерактивной анкеты регистрации с акцентом на типографику и удобство заполнения.</p>
-            <img src="images/work2.png" alt="Скриншот проекта UI-дизайна анкеты">
-            <div class="work-tags">
-              <span class="work-tag">UI/UX</span>
-              <span class="work-tag">HTML Forms</span>
-              <span class="work-tag">CSS Flexbox</span>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <span>© 2026 Кремнев Н. Д., группа ИТКГ-525</span>
-      <div class="footer-links">
-        <a href="index.html">Главная</a>
-        <a href="about.html">Обо мне</a>
-        <a href="skills.html">Навыки</a>
-        <a href="contacts.html">Контакты</a>
-      </div>
-    </footer>
-  </div>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <p class="label">Учебные проекты</p>
+    <h1>Работы<span>.</span></h1>
+    
+    <div class="works-grid">
+      <a class="project" href="archive.html">
+        <div class="preview mint"><img src="preview-archive.png" width="1080" height="675" alt="Таблица сезонов и галерея обложек"></div>
+        <div class="project-line"><h2>Медиатека</h2><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></div>
+        <p>Каталог сезонов с фильтром по годам</p>
+      </a>
+      <a class="project" href="orbit.html">
+        <div class="preview lilac"><img src="preview-orbit.png" width="1080" height="675" alt="Тёмная форма с иллюстрацией планеты"></div>
+        <div class="project-line"><h2>Космическая анкета</h2><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></div>
+        <p>Форма регистрации с проверкой данных</p>
+      </a>
+    </div>
+    <div class="actions"><a class="action" href="contacts.html">Связаться со мной <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
+  </main>
+  <footer class="wrap bottom">
+    <span>© Николай Кремнев, 2026</span>
+    <a href="https://github.com/BoiLeR1337/portfolio-lab7">Код на GitHub <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+  </footer>
 </body>
 </html>

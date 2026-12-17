@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Космическая анкета — Николай Кремнев</title>
+  <meta name="description" content="Учебная форма. Браузер проверяет поля на устройстве. Введённые данные никуда не отправляются.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="wrap top">
+    <a class="brand" href="index.html" aria-label="Николай Кремнев, на главную">
+      <img src="icon.svg" width="40" height="40" alt="">Николай Кремнев
+    </a>
+    <nav aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="skills.html">Навыки</a>
+        <a href="projects.html" aria-current="location">Работы</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <div class="demo-bar"><a class="back text-link" href="projects.html">К работам <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a> <span>Учебный проект</span></div>
+
+    <section class="demo orbit">
+      <div class="space">
+        <div class="planet" aria-hidden="true"></div>
+        <h1>Космическая<br>анкета</h1>
+      </div>
+      <form id="signup" autocomplete="off">
+        <label>Имя и фамилия
+          <input required maxlength="70" pattern=".*\S.*" placeholder="Например, Анна Орлова">
+        </label>
+        <label>Электронная почта
+          <input type="email" placeholder="name@example.org" required>
+        </label>
+        <label>Направление
+          <select required>
+            <option value="">Выберите направление</option>
+            <option>Дизайн</option><option>Веб-разработка</option><option>3D-графика</option>
+          </select>
+        </label>
+        <button type="submit">Проверить анкету <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button>
+        <output aria-live="polite"></output>
+      </form>
+    </section>
+    <script>
+      const form = document.querySelector('#signup');
+      const result = form.querySelector('output');
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        result.value = 'Анкета заполнена верно. Данные остались на устройстве.';
+      });
+      form.addEventListener('input', () => { result.value = ''; });
+    </script>
+    <p class="note">Учебная форма. Браузер проверяет поля на устройстве. Введённые данные никуда не отправляются.</p>
+  </main>
+  <footer class="wrap bottom">
+    <span>© Николай Кремнев, 2026</span>
+    <a href="https://github.com/BoiLeR1337/portfolio-lab7">Код на GitHub <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+  </footer>
+</body>
+</html>

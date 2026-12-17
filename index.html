@@ -1,88 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Портфолио | Кремнев Николай</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Портфолио — Николай Кремнев</title>
+  <meta name="description" content="Веб-разработка и дизайн интерфейсов. Учебные проекты Николая Кремнева.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="container">
-    <header class="site-header">
-      <a class="brand" href="index.html">Кремнев Николай</a>
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="index.html" class="active" aria-current="page">Главная</a>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="wrap top">
+    <a class="brand" href="index.html" aria-label="Николай Кремнев, на главную">
+      <img src="icon.svg" width="40" height="40" alt="">Николай Кремнев
+    </a>
+    <nav aria-label="Основная навигация">
+        <a href="index.html" aria-current="page">Главная</a>
         <a href="about.html">Обо мне</a>
         <a href="skills.html">Навыки</a>
-        <a href="projects.html">Примеры работ</a>
+        <a href="projects.html">Работы</a>
         <a href="contacts.html">Контакты</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="about">
-        <div class="about-text">
-          <h1>Портфолио</h1>
-          <h2>Кремнев Николай</h2>
-          <p class="subtitle">Веб-разработчик и дизайнер интерфейсов</p>
-          <p class="description">
-            Студент РГУ им. А. Н. Косыгина направления «Информационные технологии и дизайн»
-            (группа ИТКГ-525). Создаю современные веб-страницы, интерфейсы и учебные проекты.
-          </p>
-          <div class="facts">
-            <div class="fact-item">✦ РГУ им. А. Н. Косыгина</div>
-            <div class="fact-item">✦ HTML / CSS / UI-дизайн</div>
-          </div>
-          <div class="actions">
-            <a class="btn" href="about.html">Подробнее обо мне</a>
-            <a class="btn btn-outline" href="contacts.html">Связаться</a>
-          </div>
-        </div>
-        <div class="about-image">
-          <img src="photo.jpg" alt="Фотография Николая Кремнева">
-        </div>
-      </section>
-
-      <section class="sections-overview">
-        <h2>Разделы сайта</h2>
-        <p class="subtitle">Каждый раздел портфолио вынесен на отдельную страницу.</p>
-        <div class="sections-grid">
-          <a class="section-card" href="about.html">
-            <h3>Обо мне</h3>
-            <p>Информация об обучении в РГУ им. А. Н. Косыгина, профиле подготовки и профессиональных интересах.</p>
-            <span class="card-link">Открыть раздел →</span>
-          </a>
-          <a class="section-card" href="skills.html">
-            <h3>Навыки</h3>
-            <p>Ключевые Soft skills и Hard skills: вёрстка, UI/UX, работа с графикой, Git и современными инструментами.</p>
-            <span class="card-link">Открыть раздел →</span>
-          </a>
-          <a class="section-card" href="projects.html">
-            <h3>Примеры работ</h3>
-            <p>Подборка учебных и пет-проектов по веб-вёрстке и проектированию пользовательских интерфейсов.</p>
-            <span class="card-link">Открыть раздел →</span>
-          </a>
-          <a class="section-card" href="contacts.html">
-            <h3>Контакты</h3>
-            <p>Способы связи, прямые ссылки и QR-коды для быстрого перехода в Telegram, GitHub и звонка.</p>
-            <span class="card-link">Открыть раздел →</span>
-          </a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <span>© 2026 Кремнев Н. Д., группа ИТКГ-525</span>
-      <div class="footer-links">
-        <a href="about.html">Обо мне</a>
-        <a href="skills.html">Навыки</a>
-        <a href="projects.html">Примеры работ</a>
-        <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero">
+      <div>
+        <p class="label">Веб-разработка и дизайн</p>
+        <h1>Николай<br>Кремнев<span>.</span></h1>
+        <p class="intro">Учусь в РГУ им. А. Н. Косыгина. Проектирую интерфейсы в Figma и превращаю макеты в адаптивные сайты.</p>
+        <div class="actions"><a class="action" href="projects.html">Смотреть работы <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a> <a class="text-link" href="about.html">Обо мне <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
       </div>
-    </footer>
-  </div>
+      <figure class="print">
+        <img src="photo.jpg" width="2560" height="1440" alt="Николай и Мэдкид на фоне витрины">
+        <figcaption>С Мэдкидом <span aria-hidden="true">✳</span></figcaption>
+        <svg class="tape" viewBox="0 0 160 50" aria-hidden="true"><path fill="#f3d37e" fill-opacity=".92" d="M0 1h160l-4 6 4 5-5 5 5 7-5 4 5 5-5 5 5 10H0l5-7-5-5 5-6-5-6 6-7-5-5 4-6z"/></svg>
+      </figure>
+    </section>
+    <section class="featured">
+      <div class="row"><h2>Избранные работы</h2><a class="text-link" href="projects.html">Все работы <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
+      
+    <div class="works-grid">
+      <a class="project" href="archive.html">
+        <div class="preview mint"><img src="preview-archive.png" width="1080" height="675" alt="Таблица сезонов и галерея обложек"></div>
+        <div class="project-line"><h2>Медиатека</h2><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></div>
+        <p>Каталог сезонов с фильтром по годам</p>
+      </a>
+      <a class="project" href="orbit.html">
+        <div class="preview lilac"><img src="preview-orbit.png" width="1080" height="675" alt="Тёмная форма с иллюстрацией планеты"></div>
+        <div class="project-line"><h2>Космическая анкета</h2><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></div>
+        <p>Форма регистрации с проверкой данных</p>
+      </a>
+    </div>
+    </section>
+  </main>
+  <footer class="wrap bottom">
+    <span>© Николай Кремнев, 2026</span>
+    <a href="https://github.com/BoiLeR1337/portfolio-lab7">Код на GitHub <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+  </footer>
 </body>
 </html>

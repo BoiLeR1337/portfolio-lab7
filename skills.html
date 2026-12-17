@@ -1,75 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Навыки | Кремнев Николай</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Навыки — Николай Кремнев</title>
+  <meta name="description" content="Инструменты для дизайна, вёрстки, работы с графикой и настройки хостинга.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="container">
-    <header class="site-header">
-      <a class="brand" href="index.html">Кремнев Николай</a>
-      <nav class="nav" aria-label="Основная навигация">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="wrap top">
+    <a class="brand" href="index.html" aria-label="Николай Кремнев, на главную">
+      <img src="icon.svg" width="40" height="40" alt="">Николай Кремнев
+    </a>
+    <nav aria-label="Основная навигация">
         <a href="index.html">Главная</a>
         <a href="about.html">Обо мне</a>
-        <a href="skills.html" class="active" aria-current="page">Навыки</a>
-        <a href="projects.html">Примеры работ</a>
+        <a href="skills.html" aria-current="page">Навыки</a>
+        <a href="projects.html">Работы</a>
         <a href="contacts.html">Контакты</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="skills">
-        <h1>Навыки</h1>
-        <p class="subtitle">Soft skills / Hard skills</p>
-        <p class="description">
-          Умею структурировать задачи, работать с обратной связью и доводить учебные и
-          практические проекты до результата. Внимателен к деталям, быстро осваиваю новые
-          инструменты и ищу понятные пользователю и команде решения.
-        </p>
-
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>UX/UI</h3>
-            <p>Figma, прототипирование, дизайн-системы</p>
-          </div>
-          <div class="skill-card">
-            <h3>Frontend</h3>
-            <p>HTML5, CSS3 (Grid, Flexbox), JavaScript, GitHub Pages</p>
-          </div>
-          <div class="skill-card">
-            <h3>Сети и хостинг</h3>
-            <p>DNS-записи (A, CNAME, MX), настройка доменов, Git, Node.js</p>
-          </div>
-          <div class="skill-card">
-            <h3>Visual</h3>
-            <p>Adobe Photoshop, Illustrator, типографика</p>
-          </div>
-          <div class="skill-card">
-            <h3>Motion / 3D</h3>
-            <p>After Effects, CapCut, базовый Blender</p>
-          </div>
-          <div class="skill-card">
-            <h3>AI tools</h3>
-            <p>ChatGPT, Gemini, DeepSeek — ускорение прототипирования</p>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <span>© 2026 Кремнев Н. Д., группа ИТКГ-525</span>
-      <div class="footer-links">
-        <a href="index.html">Главная</a>
-        <a href="about.html">Обо мне</a>
-        <a href="projects.html">Примеры работ</a>
-        <a href="contacts.html">Контакты</a>
-      </div>
-    </footer>
-  </div>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <p class="label">Инструменты и опыт</p>
+    <h1>Навыки<span>.</span></h1>
+    <div class="skills-grid">
+      <article class="skill-card">
+        <span class="num">01</span>
+        <h2>Интерфейсы</h2>
+        <p>Собираю прототипы из компонентов и продумываю переходы между экранами.</p>
+        <strong>Figma</strong>
+      </article>
+      <article class="skill-card">
+        <span class="num">02</span>
+        <h2>Веб-вёрстка</h2>
+        <p>Размечаю страницы, строю сетки и добавляю интерактивные элементы.</p>
+        <strong>HTML · CSS · JavaScript</strong>
+      </article>
+      <article class="skill-card">
+        <span class="num">03</span>
+        <h2>Публикация</h2>
+        <p>Веду историю изменений, подключаю домены и проверяю DNS-записи.</p>
+        <strong>Git · GitHub Pages · DNS</strong>
+      </article>
+      <article class="skill-card">
+        <span class="num">04</span>
+        <h2>Графика</h2>
+        <p>Работаю с фотографиями, рисую векторные элементы и подбираю шрифты.</p>
+        <strong>Photoshop · Illustrator</strong>
+      </article>
+      <article class="skill-card">
+        <span class="num">05</span>
+        <h2>Видео и 3D</h2>
+        <p>Монтирую короткие видео, изучаю анимацию и объёмную графику.</p>
+        <strong>After Effects · CapCut · Blender</strong>
+      </article>
+      <article class="skill-card">
+        <span class="num">06</span>
+        <h2>Прототипирование</h2>
+        <p>Сравниваю варианты текстов и проверяю идеи для учебных макетов.</p>
+        <strong>ChatGPT · Gemini · DeepSeek</strong>
+      </article>
+    </div>
+    <div class="actions"><a class="action" href="projects.html">Смотреть работы <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
+  </main>
+  <footer class="wrap bottom">
+    <span>© Николай Кремнев, 2026</span>
+    <a href="https://github.com/BoiLeR1337/portfolio-lab7">Код на GitHub <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+  </footer>
 </body>
 </html>
